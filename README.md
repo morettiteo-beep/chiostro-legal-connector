@@ -1,5 +1,7 @@
 # Chiostro Legal AI: connector for Claude
 
+[![Chiostro Legal MCP Server - Listed on Claude AI Directory](https://www.claudeai.directory/badge/chiostro-legal-mcp-server)](https://www.claudeai.directory/launches/chiostro-legal-mcp-server)
+
 Chiostro is a legal research connector for Claude on Italian and EU law: https://chiostro.legal
 
 Chiostro is listed in Claude's connector directory. Add it in a minute and, from the conversation you are already working in, query the sources of Italian law that Chiostro holds in its database: legislation in force, case law and regulatory practice, every statement with a reference to the source it comes from.
