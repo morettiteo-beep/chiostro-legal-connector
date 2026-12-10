@@ -3,8 +3,25 @@
   "name": "legal.chiostro/connector",
   "title": "Chiostro Legal AI",
   "description": "Search and read Italian and EU legal sources, cited answers, citation checks, procedural deadlines",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://chiostro.legal/en/connector",
+  "repository": {
+    "url": "https://github.com/morettiteo-beep/chiostro-legal-connector",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://chiostro.legal/sito/img/favicon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://chiostro.legal/sito/img/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
