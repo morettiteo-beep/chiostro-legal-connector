@@ -4,7 +4,7 @@
 
 Chiostro is a legal research connector for Claude on Italian and EU law: https://chiostro.legal
 
-Chiostro is listed in Claude's connector directory. Add it in a minute and, from the conversation you are already working in, query the sources of Italian law that Chiostro holds in its database: legislation in force, case law and regulatory practice, every statement with a reference to the source it comes from.
+Chiostro is listed in Claude's connector directory. Add it and, from the conversation you are already working in, query the sources of Italian law that Chiostro holds in its database: legislation in force, case law and regulatory practice, every statement with a reference to the source it comes from.
 
 This repository holds documentation only. Chiostro hosts the server; there is nothing to install.
 
@@ -44,4 +44,4 @@ Or, as a custom connector, with this address: `https://chiostro.legal/mcp`
 
 ciao@chiostro.legal. Data processing is described in the [privacy notice](https://chiostro.legal/privacy), conditions in the [Terms](https://chiostro.legal/termini).
 
-© 2026 Chiostro · IMANAGER S.R.L. · Viale Monza 256, Milan, Italy
+© 2026 Chiostro
